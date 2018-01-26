@@ -7,6 +7,17 @@
 ## Vad ska jag göra nästa gång?
 
 
+# Fredag 2018-01-26
+
+## Vad har jag gjort idag?
+Idag har jag byggt upp ett css grid för min huvudsida och börjat designera vart de olika huvudelementen ska ta vägen. 
+
+## Vad har jag lärt mig / vad har varit svårt?
+Att CSS inte gillar mig och hur man faktiskt använder media queries "optimalt". Det som har varit svårt idag var att få media query att fungera. 
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta att utveckla huvudsidan genom att gå efter min stilguide. Jag ska även börja bygga de andra undersidorna. 
+
 # Fredag 2018-01-19
 
 ## Vad har jag gjort idag?
