@@ -1,4 +1,12 @@
-# 2018-01-19
+# 2018-x-x
+
+## Vad har jag gjort idag?
+
+## Vad har jag lärt mig / vad har varit svårt?
+
+## Vad ska jag göra nästa gång?
+
+# Fredag 2018-01-19
 
 ## Vad har jag gjort idag?
 * Skapat ett konto på GitHub
