@@ -3,10 +3,10 @@
 ## Vad har jag gjort idag?
 * Skapat ett konto på GitHub
 * Installerat GitHub desktop
-* Skapat ett gridlayout 
+* Skapat ett gridlayout på papper. 
 
 ## Vad har jag lärt mig / vad har varit svårt?
-Jag har lärt mig hur man använder GitHub,inget idag avr speciellt svårt. 
+Jag har lärt mig hur man använder GitHub, inget idag var speciellt svårt. 
 
 ## Vad ska jag göra nästa gång?
-Nästa gång ska jag göra en css över min hemsida. 
+Nästa gång ska jag göra ett grid över sidan och börja skriva css för min sida. 
