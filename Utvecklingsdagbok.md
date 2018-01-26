@@ -1,4 +1,4 @@
-# 2018-x-x
+# Fredag 2018-x-x
 
 ## Vad har jag gjort idag?
 
