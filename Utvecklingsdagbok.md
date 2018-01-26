@@ -6,6 +6,7 @@
 
 ## Vad ska jag göra nästa gång?
 
+
 # Fredag 2018-01-19
 
 ## Vad har jag gjort idag?
