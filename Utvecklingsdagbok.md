@@ -7,6 +7,17 @@
 ## Vad ska jag göra nästa gång?
 
 
+# Fredag 2018-02-02
+
+## Vad har jag gjort idag?
+Idag har jag lagt articles bild på det korrekta stället... och blivit misshandlad av css...
+
+## Vad har jag lärt mig / vad har varit svårt?
+Hur lång tid webbutveckling egentligen tar, hur man lägger olika element över varandra. 
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta att lägga till bilder och skriva JS för mina menyer. 
+
 # Fredag 2018-01-26
 
 ## Vad har jag gjort idag?
