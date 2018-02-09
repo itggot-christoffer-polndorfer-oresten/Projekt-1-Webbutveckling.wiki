@@ -6,6 +6,16 @@
 
 ## Vad ska jag göra nästa gång?
 
+# Fredag 2018-02-09
+
+## Vad har jag gjort idag?
+Idag har jag inte fått speciellt mycket gjort då jag haft stora problem med att css och webbsidan går sönder så fort jag gör minsta lilla sak. 
+
+## Vad har jag lärt mig / vad har varit svårt?
+Det som har varit svårt är att css inte samarbetar med mig när jag försöker lägga till eller ta bort saker. Den förstör allt annat som fungerar när jag försöker lösa ett problem. 
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag skriva JS för mina menyer!!
 
 # Fredag 2018-02-02
 
