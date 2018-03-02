@@ -6,6 +6,18 @@
 
 ## Vad ska jag göra nästa gång?
 
+# Fredag 2018-03-02
+
+## Vad har jag gjort idag?
+Idag har jag skrivit JS och fått båda menyerna att fungera felfritt. 
+
+## Vad har jag lärt mig / vad har varit svårt?
+Grunderna till JS
+
+## Vad ska jag göra nästa gång?
+Ska försöka få klart projektet. 
+
+
 # Fredag 2018-02-09
 
 ## Vad har jag gjort idag?
