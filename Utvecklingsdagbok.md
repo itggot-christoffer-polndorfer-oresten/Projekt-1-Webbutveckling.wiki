@@ -6,6 +6,17 @@
 
 ## Vad ska jag göra nästa gång?
 
+# Fredag 2018-03-16
+
+## Vad har jag gjort idag?
+Idag har jag spenderat dagen att visa mina photoshop kunskaper och påbörjade att lägga in stasis
+
+## Vad har jag lärt mig / vad har varit svårt?
+Lärt mig en del i PS och att komma ihåg hur stasis fungerade var svårt. 
+
+## Vad ska jag göra nästa gång?
+få stasis att fungera helt och hållet. 
+
 # Fredag 2018-03-02
 
 ## Vad har jag gjort idag?
