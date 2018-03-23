@@ -6,6 +6,17 @@
 
 ## Vad ska jag göra nästa gång?
 
+# Fredag 2018-03-23
+
+## Vad har jag gjort idag?
+Idag har jag färdigställt sidan, vilket innebär att jag har gjort media queries för desktop, samt lagt in de sista grejerna och länkat ihop de olika HTML sidorna. 
+
+## Vad har jag lärt mig / vad har varit svårt?
+Jag repeterade hur man skrev media quereis samt hittade en ny regel som hjälpte mig. "Background-position: Center". 
+
+## Vad ska jag göra nästa gång?
+Ingen nästa gång med detta projekt!
+
 # Fredag 2018-03-16
 
 ## Vad har jag gjort idag?
